@@ -1,10 +1,11 @@
 # 🏥 Application of ADASYN and Bayesian Optimization to Random Forests for Cervical Cancer Classification
 Proyek ini merupakan eksperimen **Machine Learning** untuk mengklasifikasikan data medis. 
 Tantangan utama dalam dataset medis adalah **ketidakseimbangan kelas (Imbalanced Data)** dan **waktu komputasi yang besar** dari penggunaan metode optimasi konvesional seperti GridSearchCV, 
-yang sering kali membuat model bias terhadap kelas mayoritas dan pemakaian waktu yang lama 
-
+yang sering kali membuat model bias terhadap kelas mayoritas dan pemakaian waktu yang lama.
 Untuk menyelesaikan masalah ini, 
 proyek ini mengimplementasikan algoritma **Random Forest** yang dioptimasi menggunakan teknik *oversampling* **ADASYN** dan *hyperparameter tuning* dengan **Bayesian Optimization**.
+
+Proyek ini juga sudah di publikasikan pada MEI 2026 di SISFO Jurnal Ilmiah yang terakreditasi Sinta 3 https://doi.org/10.29103/sisfo.v10i1.26973
 
 ## 📁 Struktur Proyek & Alur Eksperimen
 
